@@ -1,1 +1,1 @@
-{"v": "0.26", "exe": "Tekton.exe.gz", "sha256": "ec10752c10e3f2cd0bad1ee577c442467bdfa0a6cd390bc55e71c7487e584117", "bytes": 33180672, "nota": "Utilidad editable, rendimientos rubro por rubro y campo para el enlace.", "fecha": "2026-12-25"}
+{"v": "0.27", "exe": "Tekton.exe.gz", "sha256": "cc55105805a38f27884a65bd3d402f266a55db5c33629e0e0b9b4d26a4bd7b19", "bytes": 33185792, "nota": "Lee APU con cifras separadas por espacios y desagregación sin nombres.", "fecha": "2026-12-25"}
