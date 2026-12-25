@@ -1,1 +1,1 @@
-{"v": "0.30", "exe": "Tekton.exe.gz", "sha256": "58c572850c794419d2ce6a86a6cbeff6e78a006fedf380bf4273156aa00fe4e4", "bytes": 33204736, "nota": "Corrige el nombre de las ciudades en la lista de procesos. Lee APU de InterPro y otros formatos de obra.", "fecha": "2026-12-25"}
+{"v": "0.31", "exe": "Tekton.exe.gz", "sha256": "675beb206ac10404c9227586f74f8ebf3b447a5539b0059219f7f619c3dd7c59", "bytes": 33209856, "nota": "Revisa que cada mano de obra tenga precio y cumpla el costo horario mínimo de ley 2026, en Insumos y CPC.", "fecha": "2026-12-25"}
