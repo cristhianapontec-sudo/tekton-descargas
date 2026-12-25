@@ -1,1 +1,1 @@
-{"v": "0.27", "exe": "Tekton.exe.gz", "sha256": "cc55105805a38f27884a65bd3d402f266a55db5c33629e0e0b9b4d26a4bd7b19", "bytes": 33185792, "nota": "Lee APU con cifras separadas por espacios y desagregación sin nombres.", "fecha": "2026-12-25"}
+{"v": "0.28", "exe": "Tekton.exe.gz", "sha256": "d1a9fb3bd79f173d9297df705abb7f478b7a4714b1831d3a2fa15b01cf5e45c7", "bytes": 33185792, "nota": "Lee más formatos de APU y abre Licita.ec cuando falta el enlace.", "fecha": "2026-12-25"}
