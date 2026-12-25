@@ -1,1 +1,1 @@
-{"v": "0.28", "exe": "Tekton.exe.gz", "sha256": "d1a9fb3bd79f173d9297df705abb7f478b7a4714b1831d3a2fa15b01cf5e45c7", "bytes": 33185792, "nota": "Lee más formatos de APU y abre Licita.ec cuando falta el enlace.", "fecha": "2026-12-25"}
+{"v": "0.29", "exe": "Tekton.exe.gz", "sha256": "5f4d22652e61e29914003231bc2e83d44e8f7daf04f708ae3cdbc9a59ad57013", "bytes": 33202176, "nota": "Lee más formatos de APU (InterPro, VAE al lado, rendimiento único por rubro) y los rubros con diferencia de un centavo ya se pueden mover en Monto objetivo.", "fecha": "2026-12-25"}
