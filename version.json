@@ -1,1 +1,1 @@
-{"v": "0.20", "exe": "Tekton.exe.gz", "sha256": "188dc178f57b39f8c650900bedd13183ffd1e372ac588ae7f5b3d229986f4240", "bytes": 33156096, "nota": "Búsqueda por obra y por entidad, estado según el cronograma y crear oferta desde la lista.", "fecha": "2026-12-25"}
+{"v": "0.21", "exe": "Tekton.exe.gz", "sha256": "1c79ad31488d586ed4d7c4deb5ddaf744147e308806d9b909cecbf91270aadc4", "bytes": 33159680, "nota": "Crear oferta guía paso a paso y arma el presupuesto solo al copiar el enlace.", "fecha": "2026-12-25"}
