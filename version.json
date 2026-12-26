@@ -1,1 +1,1 @@
-{"v": "0.37", "exe": "Tekton.exe.gz", "sha256": "9f575a2b1de8693efb9addd499e1bc01040b727387745c45b876f70666c586fb", "bytes": 33260032, "nota": "Mejor lectura de Excel con un APU por hoja y rubros repetidos", "fecha": "2026-12-26"}
+{"v": "0.38", "exe": "Tekton.exe.gz", "sha256": "521092eb96a8db6ccd645d79b06b307563568483a567adf504961afae8d5d88e", "bytes": 33263616, "nota": "Mejor lectura de APU: mano de obra con categoría en otra columna, herramienta menor impresa, nombres cortados o pegados", "fecha": "2026-12-26"}
